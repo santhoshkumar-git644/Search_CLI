@@ -1,0 +1,1 @@
+Search engines like Google index billions of web pages. Indexing involves tokenization and inversion of text. Ranking algorithms determine the order of search results. Relevance scoring helps users find the most useful information. Modern search engines use machine learning for better results.multiple

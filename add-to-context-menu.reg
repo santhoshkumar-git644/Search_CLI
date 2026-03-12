@@ -1,0 +1,17 @@
+Windows Registry Editor Version 5.00
+
+; Add "Search Here" to folder context menu (right-click on folders)
+[HKEY_CLASSES_ROOT\Directory\shell\SearchHere]
+@="Search Here"
+"Icon"="shell32.dll,22"
+
+[HKEY_CLASSES_ROOT\Directory\shell\SearchHere\command]
+@="\"C:\\Users\\SANGAMESHWAR\\OneDrive - International Institute of Information Technology\\Documents\\COMPUTER-PROJECT\\search-engine\\search-here.bat\" \"%1\""
+
+; Add "Search Here" to folder background context menu (right-click in empty space)
+[HKEY_CLASSES_ROOT\Directory\Background\shell\SearchHere]
+@="Search Here"
+"Icon"="shell32.dll,22"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\SearchHere\command]
+@="cmd.exe /c \"cd /d \"%V\" && \"C:\\Users\\SANGAMESHWAR\\OneDrive - International Institute of Information Technology\\Documents\\COMPUTER-PROJECT\\search-engine\\search-here.bat\"\""

@@ -1,0 +1,18 @@
+# Mini Google Search Engine - No external dependencies required!
+# This project uses only Python standard library (Python 3.7+)
+
+# Standard library modules used:
+# - collections: defaultdict for efficient hashmap implementation
+# - math: log function for IDF and TF calculations
+# - re: regular expressions for text preprocessing
+# - string: punctuation constants
+# - os/pathlib: file system operations
+# - typing: type hints for better code documentation
+# - unittest: testing framework
+
+# Optional dependencies (for enhanced features):
+# nltk - for advanced NLP features
+# numpy - for numerical operations
+# matplotlib - for visualization
+
+python_requires=">= 3.7"

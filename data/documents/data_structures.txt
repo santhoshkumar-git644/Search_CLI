@@ -1,0 +1,1 @@
+Data structures are fundamental to computer science. Hash maps provide constant time lookup. Heaps are useful for priority queue operations. Trees organize data hierarchically. Graphs connect nodes with edges for complex relationships.
